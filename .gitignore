@@ -1,0 +1,34 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Node / Dashboard
+node_modules/
+dashboard/dist/
+dashboard/dist-ssr/
+dashboard/coverage/
+dashboard/playwright-report/
+dashboard/test-results/
+*.local
+
+# Logs & OS
+*.log
+*.db
+*.sqlite*
+.DS_Store
+Thumbs.db
